@@ -8,11 +8,11 @@ Describe common information for modules such as
 Common information
 * Based on template in Annex A of ISO 22166-1
 * Provided rough information
-* > Provided in XML by module developer/manufacturer/designer/integrator
+> Provided in XML by module developer/manufacturer/designer/integrator
 * Used for rough integration/connection of modules 
-* Detailed information should be provided in lower information model such as 202, 203, and 3xx.
+> Detailed information should be provided in lower information model such as 202, 203, and 3xx.
 * Describe functions/interfaces provided by modules but not used by modules
-* From viewpoint of producer and consumer
+> From viewpoint of producer and consumer
 
 Information model for SW aspects and HW aspects: 
 
