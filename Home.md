@@ -27,4 +27,5 @@ Operating environments/conditions
 >> Female and Male  for Mechanical and Elec. Ifs.
 >> provided(provider) and required(consumer) for SW IFs
 * Interface pose/size if necessary
+
 Used for check the interconnection and invoke the services
