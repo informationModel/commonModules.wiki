@@ -24,7 +24,7 @@ Operating environments/conditions
 >> Electrical Interface
 >> Software Interface
 > According to Shape or Role
-Female and Male  for Mechanical and Elec. Ifs.
-provided(provider) and required(consumer) for SW IFs
-Interface pose/size if necessary
+>> Female and Male  for Mechanical and Elec. Ifs.
+>> provided(provider) and required(consumer) for SW IFs
+* Interface pose/size if necessary
 Used for check the interconnection and invoke the services
