@@ -24,6 +24,7 @@ Operating environments/conditions
 >> Mechanical interface
 >> Electrical Interface
 >> Software Interface
+
 > According to Shape or Role
 
 >> Female and Male  for Mechanical and Elec. Ifs.
