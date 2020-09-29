@@ -1,9 +1,10 @@
 Common Information Model :
 
-Describe common information for modules such as 
+Describe common information for modules such as
 Module with hardware aspect and software aspect (Abbreviation: HWSW module)
 Module with only hardware aspects(Abbreviation: HW module)
 Module with only software aspects(Abbreviation: SW module)
+
 Common information
 Based on template in Annex A of ISO 22166-1
 Provided rough information
