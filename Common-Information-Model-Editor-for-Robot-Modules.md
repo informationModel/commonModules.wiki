@@ -5,4 +5,8 @@ How to run the editor:
 - 모듈의 기본 정보를 입력하고 모듈 아이디를 생성하기 위한 페이지다.
 - 사용자는 모듈의 기본 정보와 모듈 아이디를 생성하기 위한 정보를 입력한 후에, Create ModuleID 버튼을 누르면 모듈아이디가 생성이 된다.
 ### IDnType Page
-- 모듈
+- 모듈 아이디와 관련된 정보를 입력하는 페이지이다.
+- 이 페이지는 General Information Page에서 입력 받은 몇몇 정보들이 사전에 미리 입력이 되어있다.
+- ID Type이 Basic이면 하드웨어나 소프트웨어 Aspects를 가질 수 없기 때문에 종속되는 하드웨어, 소프트웨어 모듈 정보를 추가할 수 있는 리스트가 나타나지 않고, Composite이면 리스트가 나타나게 된다.
+### Properties Page
+- 프로퍼티
