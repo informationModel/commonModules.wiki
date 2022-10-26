@@ -31,3 +31,13 @@ Property, OS Type, Compiler Type, Execution Type, Libraries로 나누어져 있�
    - 모듈의 실행 정보를 입력할 수 있다.
 - Libraries
    - 모듈이 사용하는 소프트웨어 정보를 입력할 수 있다.
+### IOVariables Page
+모듈의 입출력 정보를 입력하는 페이지이다.
+input, output, inout 정보를 구분해서 추가해야하기 때문에, 사용자는 입력할 정보의 트리뷰어를 먼저 선택해야 한다.   
+사용자가 입력한 정보는 현재 선택한 트리뷰어와 실제 모듈의 입출력 변수에 입력이 된다.
+![image](https://user-images.githubusercontent.com/72057646/198154959-129bf5ad-330a-46cb-9bab-537f30343fc2.png)
+### Services Page
+### InfraStructure Page
+### SafeSecure Page
+### Modeling Page
+### ExecutableForm Page
