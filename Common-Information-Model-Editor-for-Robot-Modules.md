@@ -6,6 +6,10 @@
 ## 
 모듈의 정보를 입력하기 위한 페이지는 9개가 있다.
 ### General Information Page
+
+https://user-images.githubusercontent.com/72057646/198150011-42a628be-e74b-4d71-be09-d8bfd3764c3e.mp4
+
+
 - 모듈의 기본 정보를 입력하고 모듈 아이디를 생성하기 위한 페이지다.
 - 사용자는 모듈의 기본 정보와 모듈 아이디를 생성하기 위한 정보를 입력한 후에, Create ModuleID 버튼을 누르면 모듈아이디가 생성이 된다.
 ### IDnType Page
