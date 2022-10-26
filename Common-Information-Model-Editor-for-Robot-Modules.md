@@ -19,6 +19,7 @@ ID Type이 Basic이면 하드웨어나 소프트웨어 Aspects를 가질 수 없
 Property, OS Type, Compiler Type, Execution Type, Libraries로 나누어져 있기 때문에 사용자는 입력하고 싶은 탭을 선택한 후 입력하면 된다.   
 - Property Tab
    - 선택 사항이며, 모듈에 추가할 프로퍼티 정보가 있다면 정보를 알맞게 입력한 뒤에 Add 버튼을 통해 추가하면 된다, 추가한 정보는 트리뷰어에 등록되고 트리뷰어에서 선택한 정보에 대해서 갱신과 삭제가 가능하다.
+   - https://user-images.githubusercontent.com/72057646/198152928-2be963d4-ede3-472b-b201-b5380e5b48f8.mp4
 - OS Type, Compiler Type
    - 모듈의 운영체제와 컴파일러 정보를 입력할 수 있다.
 - Execution Type
