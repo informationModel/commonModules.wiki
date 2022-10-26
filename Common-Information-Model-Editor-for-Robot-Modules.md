@@ -15,4 +15,4 @@
 ### Properties Page
 모듈의 프로퍼티 정보를 입력하는 페이지다. Property, OS Type, Compiler Type, Execution Type, Libraries로 나누어져 있기 때문에 사용자는 입력하고 싶은 탭을 선택한 후 입력하면 된다.
 - Property Tab
--> dd
+ - dkdk
