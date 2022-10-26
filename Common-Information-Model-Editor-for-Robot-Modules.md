@@ -8,7 +8,8 @@
 모듈의 기본 정보를 입력하고 모듈 아이디를 생성하기 위한 페이지다.   
 사용자는 모듈의 기본 정보와 모듈 아이디를 생성하기 위한 정보를 입력한 후에, Create ModuleID 버튼을 누르면 모듈아이디가 생성이 된다.
 
-https://user-images.githubusercontent.com/72057646/198150011-42a628be-e74b-4d71-be09-d8bfd3764c3e.mp4
+https://user-images.githubusercontent.com/72057646/198150011-42a628be-e74b-4d71-be09-d8bfd3764c3e.mp4   
+
 ### IDnType Page
 모듈 아이디와 관련된 정보를 입력하는 페이지다.   
 이 페이지는 General Information Page에서 입력 받은 몇몇 정보들이 사전에 미리 입력이 되어있다.   
@@ -18,4 +19,9 @@ ID Type이 Basic이면 하드웨어나 소프트웨어 Aspects를 가질 수 없
 Property, OS Type, Compiler Type, Execution Type, Libraries로 나누어져 있기 때문에 사용자는 입력하고 싶은 탭을 선택한 후 입력하면 된다.   
 - Property Tab
    - 선택 사항이며, 모듈에 추가할 프로퍼티 정보가 있다면 정보를 알맞게 입력한 뒤에 Add 버튼을 통해 추가하면 된다, 추가한 정보는 트리뷰어에 등록되고 트리뷰어에서 선택한 정보에 대해서 갱신과 삭제가 가능하다.
-- ㅇㅇ
+- OS Type, Compiler Type
+   - 모듈의 운영체제와 컴파일러 정보를 입력할 수 있다.
+- Execution Type
+   - 
+- Libraries
+   - 모듈이 사용하는 소프트웨어 정보를 입력할 수 있다.
