@@ -13,7 +13,8 @@
 ### IDnType Page
 모듈 아이디와 관련된 정보를 입력하는 페이지다.   
 이 페이지는 General Information Page에서 입력 받은 몇몇 정보들이 사전에 미리 입력이 되어있다.   
-ID Type이 Basic이면 하드웨어나 소프트웨어 Aspects를 가질 수 없기 때문에 종속되는 하드웨어, 소프트웨어 모듈 정보를 추가할 수 있는 리스트가 나타나지 않고, Composite이면 리스트가 나타나게 된다.
+ID Type이 Basic이면 하드웨어나 소프트웨어 Aspects를 가질 수 없기 때문에 종속되는 하드웨어, 소프트웨어 모듈 정보를 추가할 수 있는 리스트가 나타나지 않고, Composite이면 리스트가 나타나게 된다.   
+사용자가 리스트에 등록할 모듈은 SW-HW 모듈 Repository를 보고 추가할 수 있다.
 ![image](https://user-images.githubusercontent.com/72057646/198154101-b8eeefe8-1905-498c-9f71-87475a5b4a56.png)
 
 ### Properties Page
@@ -21,7 +22,7 @@ ID Type이 Basic이면 하드웨어나 소프트웨어 Aspects를 가질 수 없
 Property, OS Type, Compiler Type, Execution Type, Libraries로 나누어져 있기 때문에 사용자는 입력하고 싶은 탭을 선택한 후 입력하면 된다.   
 - Property Tab
    - 선택 사항이며, 모듈에 추가할 프로퍼티 정보가 있다면 정보를 알맞게 입력한 뒤에 Add 버튼을 통해 추가하면 된다, 추가한 정보는 트리뷰어에 등록되고 트리뷰어에서 선택한 정보에 대해서 갱신과 삭제가 가능하다.
-   - https://user-images.githubusercontent.com/72057646/198152928-2be963d4-ede3-472b-b201-b5380e5b48f8.mp4
+   - 입력 영상은 다음 URL을 통하여 확인을 할 수 있다.   https://user-images.githubusercontent.com/72057646/198152928-2be963d4-ede3-472b-b201-b5380e5b48f8.mp4
 - OS Type, Compiler Type
    - 모듈의 운영체제와 컴파일러 정보를 입력할 수 있다.
 - Execution Type
