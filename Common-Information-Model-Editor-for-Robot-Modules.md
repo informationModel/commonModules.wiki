@@ -1,7 +1,10 @@
 # How to run Common Information Model Editor
 먼저 CIM Editor.exe를 실행한다.
 에디터는 새로운 정보를 입력할 수도 있고, 기존 XML 파일을 열 수도 있다.
-새로운 정보를 입력하고 싶다면 "입력" 버튼을, 기존 XML 파일을 열고 싶다면 "열기" 버튼을 누르면 된다.
+새로운 정보를 입력하고 싶다면 "New Module" 버튼을, 기존 XML 파일을 열고 싶다면 "Open Module" 버튼을 누르면 된다.   
+
+![image](https://user-images.githubusercontent.com/72057646/198524330-9cf5d265-dd7a-49ad-bde5-a8e3723405ff.png)   
+New Module 버튼을 눌렀을 경우에는 입력 에디터가 바로 열린다. Open Module 버튼을 눌렀을 경우에는 파일 탐색기가 먼저 열리며, 사용자는 열고자 하는 xml 파일을 선택할 수 있고, 선택된 xml 파일의 정보가 입력된 상태로 에디터가 열린다. 아래는 해당 과정을 보여주기 위한 예시 영상이다.
 ## 에디터 입력 방법
 모듈의 정보를 입력하기 위한 페이지는 9개가 있고, 각 페이지에 대한 입력 방법에 대한 설명과 예시 사진이다.
 ### General Information Page
@@ -27,10 +30,20 @@ Property, OS Type, Compiler Type, Execution Type, Libraries로 나누어져 있�
 
 - OS Type, Compiler Type
    - 모듈의 운영체제와 컴파일러 정보를 입력할 수 있다.
+   - OS, Compiler 정보는 포함된 json 파일을 통해서 관리되고 있으며, 사용자가 원하는 타입이나 버전이 없다면 json 파일을 추가시키면 자동으로 적용이 되어 입력할 수 있다. json 파일에 새로운 타입이나 버전을 추가시킬 경우에는 순서에 맞게 추가해야한다.
+   
+![image](https://user-images.githubusercontent.com/72057646/198527939-7a0d424c-5b66-41ee-afc4-ddf7a1b421ed.png)
+![image](https://user-images.githubusercontent.com/72057646/198528014-41f11074-21c6-41f4-bde1-2054d8153d69.png)
+
 - Execution Type
    - 모듈의 실행 정보를 입력할 수 있다.
+   
+![image](https://user-images.githubusercontent.com/72057646/198528053-acf6e636-1383-445a-8369-196a3ce65ae5.png)
+
 - Libraries
    - 모듈이 사용하는 소프트웨어 정보를 입력할 수 있다.
+![image](https://user-images.githubusercontent.com/72057646/198528101-272069b7-5b07-4a23-b8ce-18774df0ad8c.png)
+
 ### IOVariables Page
 모듈의 입출력 정보를 입력하는 페이지이다.
 input, output, inout 정보를 구분해서 추가해야하기 때문에, 사용자는 입력할 정보의 트리뷰어를 먼저 선택해야 한다.   
