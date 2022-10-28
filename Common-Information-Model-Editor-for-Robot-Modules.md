@@ -5,7 +5,11 @@
 
 ![image](https://user-images.githubusercontent.com/72057646/198524330-9cf5d265-dd7a-49ad-bde5-a8e3723405ff.png)   
 New Module 버튼을 눌렀을 경우에는 입력 에디터가 바로 열린다. Open Module 버튼을 눌렀을 경우에는 파일 탐색기가 먼저 열리며, 사용자는 열고자 하는 xml 파일을 선택할 수 있고, 선택된 xml 파일의 정보가 입력된 상태로 에디터가 열린다.   
-   아래는 해당 과정을 보여주기 위한 예시 영상이다.
+아래는 해당 과정을 보여주기 위한 예시 영상이다. 
+
+https://user-images.githubusercontent.com/72057646/198545467-57937e77-2de8-4579-a970-d8d66ce16da1.mp4
+
+
 ## 에디터 입력 방법
 모듈의 정보를 입력하기 위한 페이지는 9개가 있고, 각 페이지에 대한 입력 방법에 대한 설명과 예시 사진이다.
 ### General Information Page
@@ -49,7 +53,10 @@ input, output, inout 정보를 구분해서 추가해야하기 때문에, 사용
 사용자가 입력한 정보는 현재 선택한 트리뷰어와 실제 모듈의 입출력 변수에 입력이 된다.
 ![image](https://user-images.githubusercontent.com/72057646/198154959-129bf5ad-330a-46cb-9bab-537f30343fc2.png)
 ### Services Page
-FileUpload 기능 비활성화로 인한 추후 작성 예정
+모듈이 지원하는 메소드(또는 기능)를 입력하는 페이지이다.   
+처음 입력으로 서비스 프로파일을 추가해야 메소드를 하위에 추가할 수 있다. 마찬가지로 메소드를 추가해야 하위에 ArgSpec 정보를 추가할 수 있다.
+![image](https://user-images.githubusercontent.com/72057646/198535062-27fd1220-85d0-449e-8892-8bfc5d804b35.png)
+
 ### InfraStructure Page
 모듈이 지원하는 인프라 정보를 입력하는 페이지이다.   
 ![image](https://user-images.githubusercontent.com/72057646/198156476-9f466c11-c3d4-423d-bd9e-97222b18d435.png)
@@ -59,7 +66,9 @@ FileUpload 기능 비활성화로 인한 추후 작성 예정
 ![image](https://user-images.githubusercontent.com/72057646/198156589-7ada2280-e444-4140-b471-d0b6fd47bea6.png)
 
 ### Modeling Page
-FileUpload 기능 비활성화로 인한 추후 작성 예정
+시뮬레이션을 위해 모듈이 지원하는 모델링 관련 정보를 입력하는 페이지이다.
+![image](https://user-images.githubusercontent.com/72057646/198535784-7b337eac-72fa-4497-8174-44df362595c4.png)
+
 ### ExecutableForm Page
 모듈의 목적을 달성하거나 지원하기 위해 실행되는 프로그램 관련 정보를 제공하기 위해 입력받는 페이지이다.   
 exe파일의 URL이나 파일 경로, 실행하기 위한 셀 명령어 등이 입력된다.
