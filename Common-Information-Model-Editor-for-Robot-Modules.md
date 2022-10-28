@@ -32,13 +32,11 @@ Property, OS Type, Compiler Type, Execution Type, Libraries로 나누어져 있�
 - OS Type, Compiler Type
    - 모듈의 운영체제와 컴파일러 정보를 입력할 수 있다.
    - OS, Compiler 정보는 포함된 json 파일을 통해서 관리되고 있으며, 사용자가 원하는 타입이나 버전이 없다면 json 파일을 추가시키면 자동으로 적용이 되어 입력할 수 있다. json 파일에 새로운 타입이나 버전을 추가시킬 경우에는 순서에 맞게 추가해야한다.
-   
 ![image](https://user-images.githubusercontent.com/72057646/198527939-7a0d424c-5b66-41ee-afc4-ddf7a1b421ed.png)
 ![image](https://user-images.githubusercontent.com/72057646/198528014-41f11074-21c6-41f4-bde1-2054d8153d69.png)
 
 - Execution Type
-   - 모듈의 실행 정보를 입력할 수 있다.
-   
+   - 모듈의 실행 정보를 입력할 수 있다.  
 ![image](https://user-images.githubusercontent.com/72057646/198528053-acf6e636-1383-445a-8369-196a3ce65ae5.png)
 
 - Libraries
