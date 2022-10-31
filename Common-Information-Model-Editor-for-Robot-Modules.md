@@ -43,7 +43,7 @@ There are five taps for the information: **Property, OS Type, Compiler Type, Exe
 ![image](https://user-images.githubusercontent.com/72057646/198528014-41f11074-21c6-41f4-bde1-2054d8153d69.png)
 
 - Execution Type
-   - It is for executing the module 
+   - It is for executing types of the module such as periodic execution, event driven execution, real-time execution etc.
 ![image](https://user-images.githubusercontent.com/72057646/198528053-acf6e636-1383-445a-8369-196a3ce65ae5.png)
 
 - Libraries
@@ -74,11 +74,10 @@ It is for information of simulation modeling of the module.
 ![image](https://user-images.githubusercontent.com/72057646/198535784-7b337eac-72fa-4497-8174-44df362595c4.png)
 
 ### ExecutableForm Page
-모듈의 목적을 달성하거나 지원하기 위해 실행되는 프로그램 관련 정보를 제공하기 위해 입력받는 페이지이다.   
-exe파일의 URL이나 파일 경로, 실행하기 위한 셀 명령어 등이 입력된다.
+It is for information of running the program of the module. such as .exe file name, URL, file path, execution commands with options etc.
 ![image](https://user-images.githubusercontent.com/72057646/198156879-762cc54e-7026-4319-b853-17fa9e82b341.png)
 ![image](https://user-images.githubusercontent.com/72057646/198156906-d9c00e75-097d-4250-9292-e5d23728946d.png)
 
-### XML 파일 저장
-모든 페이지를 입력하거나 입력 중간에 XML 파일로 저장을 하고 싶다면 Finish 버튼을 통해서 XML 파일로 저장이 가능하다.   
-사용자는 저장할 위치를 지정하면, 해당 위치에 모듈이름.xml 파일로 저장이 된다.
+### Save XML format file
+At the end or the middle of the entering the information, pressing Finish buttons saves the information as XML file format.   
+User can specified a location or directory for saving XML format files.
