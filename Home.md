@@ -1,3 +1,7 @@
+Source code of the editor of information model for robot modules is available with the specified license .
+
+***
+
 Common Information Model :
 
 Describe common information for modules such as
