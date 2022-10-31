@@ -11,23 +11,27 @@ https://user-images.githubusercontent.com/72057646/198545467-57937e77-2de8-4579-
 ## How to enter the information model
 There are 9 pages for entering the information for a module.
 ### General Information Page
-It is for the basic information for a module and creates the module id. <br>   
+it is for the basic information for a module and creates the module id. <br>   
 After entering the information the for module id, press **Create ModuleID** button for automatic id generation.
 
 ![image](https://user-images.githubusercontent.com/72057646/198153986-963f18a2-e86e-4e37-848f-da3fc46e205c.png)
 
 ### IDnType Page
-모듈 아이디와 관련된 정보를 입력하는 페이지다.   
-이 페이지는 General Information Page에서 입력 받은 몇몇 정보들이 사전에 미리 입력이 되어있다.   
-ID Type이 Basic이면 하드웨어나 소프트웨어 Aspects를 가질 수 없기 때문에 종속되는 하드웨어, 소프트웨어 모듈 정보를 추가할 수 있는 리스트가 나타나지 않고, Composite이면 리스트가 나타나게 된다.   
-사용자가 리스트에 등록할 모듈은 SW-HW 모듈 Repository를 보고 추가할 수 있다.
+It is for the module id and related information. <br>   
+Some of information from the General Information Page is inset ed. <br>   
+If ID Type is Basic then entering HW Aspects and SW Aspects are allowed only for Composite ID Type. <br>
+Entering those Aspects are not activated in Basic ID type. <br>   
+Users refer the SW-HW module Repository for the module IDs in the Aspects.
+
 ![image](https://user-images.githubusercontent.com/72057646/198154101-b8eeefe8-1905-498c-9f71-87475a5b4a56.png)
 
 ### Properties Page
-모듈의 프로퍼티 정보를 입력하는 페이지다.   
-Property, OS Type, Compiler Type, Execution Type, Libraries로 나누어져 있기 때문에 사용자는 입력하고 싶은 탭을 선택한 후 입력하면 된다.   
+It is for entering information for module properties. <br>   
+There are five taps for the information: **Property, OS Type, Compiler Type, Execution Type, Libraries**   
 - Property Tab
-   - 선택 사항이며, 모듈에 추가할 프로퍼티 정보가 있다면 정보를 알맞게 입력한 뒤에 Add 버튼을 통해 추가하면 된다, 추가한 정보는 트리뷰어에 등록되고 트리뷰어에서 선택한 정보에 대해서 갱신과 삭제가 가능하다.
+   - It is an optional item. After entering the information, pressing Add button to save it. <br> 
+     The entered information is displayed in the tree form viewer. <br> 
+     For changing and removing the property, select the item in the viewer.
    - 정확한 입력 영상은 다음 URL을 통하여 확인을 할 수 있다. https://user-images.githubusercontent.com/72057646/198152928-2be963d4-ede3-472b-b201-b5380e5b48f8.mp4
 ![image](https://user-images.githubusercontent.com/72057646/198154476-d0d06ff4-8f01-4dbb-86e6-a64f9a1b3429.png)
 
