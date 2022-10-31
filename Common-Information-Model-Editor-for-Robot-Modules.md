@@ -32,21 +32,22 @@ There are five taps for the information: **Property, OS Type, Compiler Type, Exe
    - It is an optional item. After entering the information, pressing Add button to save it. <br> 
      The entered information is displayed in the tree form viewer. <br> 
      For changing and removing the property, select the item in the viewer.
-   - 정확한 입력 영상은 다음 URL을 통하여 확인을 할 수 있다. https://user-images.githubusercontent.com/72057646/198152928-2be963d4-ede3-472b-b201-b5380e5b48f8.mp4
+   - For further ussage for this item, refer following video clip https://user-images.githubusercontent.com/72057646/198152928-2be963d4-ede3-472b-b201-b5380e5b48f8.mp4
 ![image](https://user-images.githubusercontent.com/72057646/198154476-d0d06ff4-8f01-4dbb-86e6-a64f9a1b3429.png)
 
 - OS Type, Compiler Type
-   - 모듈의 운영체제와 컴파일러 정보를 입력할 수 있다.
-   - OS, Compiler 정보는 포함된 json 파일을 통해서 관리되고 있으며, 사용자가 원하는 타입이나 버전이 없다면 json 파일을 추가시키면 자동으로 적용이 되어 입력할 수 있다. json 파일에 새로운 타입이나 버전을 추가시킬 경우에는 순서에 맞게 추가해야한다.
+   - It is for OS for running modules and the compiler information.
+   - The candidates of the OS, Compiler in the editor are manged in json format file. <br>
+     Adding the additional OS or compilers int the json file helps displaying in the editor for easy creating of information model for modules. 
 ![image](https://user-images.githubusercontent.com/72057646/198527939-7a0d424c-5b66-41ee-afc4-ddf7a1b421ed.png)
 ![image](https://user-images.githubusercontent.com/72057646/198528014-41f11074-21c6-41f4-bde1-2054d8153d69.png)
 
 - Execution Type
-   - 모듈의 실행 정보를 입력할 수 있다.  
+   - It is for executing the module 
 ![image](https://user-images.githubusercontent.com/72057646/198528053-acf6e636-1383-445a-8369-196a3ce65ae5.png)
 
 - Libraries
-   - 모듈이 사용하는 소프트웨어 정보를 입력할 수 있다.
+   - It is for SW libraries of the module.
 ![image](https://user-images.githubusercontent.com/72057646/198528101-272069b7-5b07-4a23-b8ce-18774df0ad8c.png)
 
 ### IOVariables Page
