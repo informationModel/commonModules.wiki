@@ -2,6 +2,11 @@
 ## Software Requirement <br>
 Download and install JAVA 17 at [NFTC OracleJDK](https://www.oracle.com/kr/java/technologies/downloads/#jdk17-windows) <br>
 Tip: Using the installer or MSI in the link is simple. 
+
+## Download CIM
+**Built Code: CIM Editor 0.9.1** <br>
+**Source Code: Common Information Model 20221031**
+
 ## Run CIM Editor.exe <br>
 **Open Module** : view and change already made common information model .xml format files <br>
 **New Module** : create a new common information model for robots <br>
