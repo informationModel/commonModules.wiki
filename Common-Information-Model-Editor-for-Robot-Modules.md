@@ -1,20 +1,18 @@
 # How to run Common Information Model Editor
-1. Run CIM Editor.exe
-   Open Module: view and change already made common information model
-   New Module: create a new common information model for robots
-
+## Run CIM Editor.exe <br>
+**Open Module** : view and change already made common information model .xml format files <br>
+**New Module** : create a new common information model for robots <br>
 ![image](https://user-images.githubusercontent.com/72057646/198524330-9cf5d265-dd7a-49ad-bde5-a8e3723405ff.png)   
-New Module 버튼을 눌렀을 경우에는 입력 에디터가 바로 열린다. Open Module 버튼을 눌렀을 경우에는 파일 탐색기가 먼저 열리며, 사용자는 열고자 하는 xml 파일을 선택할 수 있고, 선택된 xml 파일의 정보가 입력된 상태로 에디터가 열린다.   
-아래는 해당 과정을 보여주기 위한 예시 영상이다. 
 
+   Video clips for how to use the editor <br> 
 https://user-images.githubusercontent.com/72057646/198545467-57937e77-2de8-4579-a970-d8d66ce16da1.mp4
 
 
-## 에디터 입력 방법
-모듈의 정보를 입력하기 위한 페이지는 9개가 있고, 각 페이지에 대한 입력 방법에 대한 설명과 예시 사진이다.
+## How to enter the information model
+There are 9 pages for entering the information for a module.
 ### General Information Page
-모듈의 기본 정보를 입력하고 모듈 아이디를 생성하기 위한 페이지다.   
-사용자는 모듈의 기본 정보와 모듈 아이디를 생성하기 위한 정보를 입력한 후에, Create ModuleID 버튼을 누르면 모듈아이디가 생성이 된다.
+It is for the basic information for a module and creates the module id. <br>   
+After entering the information the for module id, press **Create ModuleID** button for automatic id generation.
 
 ![image](https://user-images.githubusercontent.com/72057646/198153986-963f18a2-e86e-4e37-848f-da3fc46e205c.png)
 
