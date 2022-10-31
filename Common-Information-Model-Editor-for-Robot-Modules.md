@@ -4,12 +4,12 @@
 **New Module** : create a new common information model for robots <br>
 ![image](https://user-images.githubusercontent.com/72057646/198524330-9cf5d265-dd7a-49ad-bde5-a8e3723405ff.png)   
 
-   Video clips for how to use the editor <br> 
+   A video clip for how to use the editor is available in the link. <br> 
 https://user-images.githubusercontent.com/72057646/198545467-57937e77-2de8-4579-a970-d8d66ce16da1.mp4
-
 
 ## How to enter the information model
 There are 9 pages for entering the information for a module.
+
 ### General Information Page
 it is for the basic information for a module and creates the module id. <br>   
 After entering the information the for module id, press **Create ModuleID** button for automatic id generation.
@@ -18,7 +18,7 @@ After entering the information the for module id, press **Create ModuleID** butt
 
 ### IDnType Page
 It is for the module id and related information. <br>   
-Some of information from the General Information Page is inset ed. <br>   
+Some of information from the General Information Page is inserted. <br>   
 If ID Type is Basic then entering HW Aspects and SW Aspects are allowed only for Composite ID Type. <br>
 Entering those Aspects are not activated in Basic ID type. <br>   
 Users refer the SW-HW module Repository for the module IDs in the Aspects.
@@ -52,7 +52,7 @@ There are five taps for the information: **Property, OS Type, Compiler Type, Exe
 
 ### IOVariables Page
 It is for input and output variables of the module. <br>
-For the classification of each data as input, output, inout, select a tap from the tree form viewer.   
+For the classification of each data as **input, output, inout**, select a tap from the tree form viewer.   
 The viewer shows all the entered variables.
 ![image](https://user-images.githubusercontent.com/72057646/198154959-129bf5ad-330a-46cb-9bab-537f30343fc2.png)
 
@@ -79,5 +79,5 @@ It is for information of running the program of the module. such as .exe file na
 ![image](https://user-images.githubusercontent.com/72057646/198156906-d9c00e75-097d-4250-9292-e5d23728946d.png)
 
 ### Save XML format file
-At the end or the middle of the entering the information, pressing Finish buttons saves the information as XML file format.   
+At the end or the middle of the entering the information, pressing **Finish **buttons saves the information as XML file format.   
 User can specified a location or directory for saving XML format files.
