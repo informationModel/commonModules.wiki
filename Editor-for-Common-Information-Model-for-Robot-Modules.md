@@ -1,4 +1,7 @@
 # How to run Common Information Model Editor
+## Software Requirement <br>
+Download and install JAVA 17 at [NFTC OracleJDK](https://www.oracle.com/kr/java/technologies/downloads/#jdk17-windows) <br>
+Tip: Using the installer or MSI in the link is simple. 
 ## Run CIM Editor.exe <br>
 **Open Module** : view and change already made common information model .xml format files <br>
 **New Module** : create a new common information model for robots <br>
@@ -37,7 +40,7 @@ There are five taps for the information: **Property, OS Type, Compiler Type, Exe
 
 - OS Type, Compiler Type
    - It is for OS for running modules and the compiler information.
-   - The candidates of the OS, Compiler in the editor are manged in json format file. <br>
+   - The candidates of the OS, Compiler in the editor are manged in CompilerList.json and OSList.json files. <br>
      Adding the additional OS or compilers int the json file helps displaying in the editor for easy creating of information model for modules. 
 ![image](https://user-images.githubusercontent.com/72057646/198527939-7a0d424c-5b66-41ee-afc4-ddf7a1b421ed.png)
 ![image](https://user-images.githubusercontent.com/72057646/198528014-41f11074-21c6-41f4-bde1-2054d8153d69.png)
