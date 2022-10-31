@@ -3,6 +3,8 @@ Source code of the editor of information model for robot modules is available wi
 **Built Code in <>Code Tap: CIM Editor 0.9.1** <br>
 **Source Code in <>Code Tap: Common Information Model 20221031**
 
+***
+
 Common Information Model :
 
 Describe common information for modules such as
