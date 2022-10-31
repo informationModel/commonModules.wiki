@@ -82,5 +82,5 @@ It is for information of running the program of the module. such as .exe file na
 ![image](https://user-images.githubusercontent.com/72057646/198156906-d9c00e75-097d-4250-9292-e5d23728946d.png)
 
 ### Save XML format file
-At the end or the middle of the entering the information, pressing **Finish **buttons saves the information as XML file format.   
+At the end or the middle of the entering the information, pressing **Finish** buttons saves the information as XML file format in CIM Editor 0.9.1\workspace\module.   
 User can specified a location or directory for saving XML format files.
