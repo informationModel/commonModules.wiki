@@ -51,8 +51,8 @@ There are five taps for the information: **Property, OS Type, Compiler Type, Exe
 ![image](https://user-images.githubusercontent.com/72057646/198528101-272069b7-5b07-4a23-b8ce-18774df0ad8c.png)
 
 ### IOVariables Page
-모듈의 입출력 정보를 입력하는 페이지이다.
-input, output, inout 정보를 구분해서 추가해야하기 때문에, 사용자는 입력할 정보의 트리뷰어를 먼저 선택해야 한다.   
+It is for input and output data of the module. <br>
+For the classification of each data as input, output, inout, select the information from the tree form viewer.   
 사용자가 입력한 정보는 현재 선택한 트리뷰어와 실제 모듈의 입출력 변수에 입력이 된다.
 ![image](https://user-images.githubusercontent.com/72057646/198154959-129bf5ad-330a-46cb-9bab-537f30343fc2.png)
 ### Services Page
