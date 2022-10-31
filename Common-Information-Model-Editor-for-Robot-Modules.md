@@ -1,7 +1,7 @@
 # How to run Common Information Model Editor
-먼저 CIM Editor.exe를 실행한다.
-에디터는 새로운 정보를 입력할 수도 있고, 기존 XML 파일을 열 수도 있다.
-새로운 정보를 입력하고 싶다면 "New Module" 버튼을, 기존 XML 파일을 열고 싶다면 "Open Module" 버튼을 누르면 된다.   
+1. Run CIM Editor.exe
+   Open Module: view and change already made common information model
+   New Module: create a new common information model for robots
 
 ![image](https://user-images.githubusercontent.com/72057646/198524330-9cf5d265-dd7a-49ad-bde5-a8e3723405ff.png)   
 New Module 버튼을 눌렀을 경우에는 입력 에디터가 바로 열린다. Open Module 버튼을 눌렀을 경우에는 파일 탐색기가 먼저 열리며, 사용자는 열고자 하는 xml 파일을 선택할 수 있고, 선택된 xml 파일의 정보가 입력된 상태로 에디터가 열린다.   
