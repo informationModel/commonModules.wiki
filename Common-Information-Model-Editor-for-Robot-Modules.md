@@ -51,25 +51,26 @@ There are five taps for the information: **Property, OS Type, Compiler Type, Exe
 ![image](https://user-images.githubusercontent.com/72057646/198528101-272069b7-5b07-4a23-b8ce-18774df0ad8c.png)
 
 ### IOVariables Page
-It is for input and output data of the module. <br>
-For the classification of each data as input, output, inout, select the information from the tree form viewer.   
-사용자가 입력한 정보는 현재 선택한 트리뷰어와 실제 모듈의 입출력 변수에 입력이 된다.
+It is for input and output variables of the module. <br>
+For the classification of each data as input, output, inout, select a tap from the tree form viewer.   
+The viewer shows all the entered variables.
 ![image](https://user-images.githubusercontent.com/72057646/198154959-129bf5ad-330a-46cb-9bab-537f30343fc2.png)
+
 ### Services Page
-모듈이 지원하는 메소드(또는 기능)를 입력하는 페이지이다.   
-처음 입력으로 서비스 프로파일을 추가해야 메소드를 하위에 추가할 수 있다. 마찬가지로 메소드를 추가해야 하위에 ArgSpec 정보를 추가할 수 있다.
+It is for information of services /functions that the module provide. <br>   
+Selecting a service profile is the first step to add the services. The adding ArgSpec is allowed after the adding services. 
 ![image](https://user-images.githubusercontent.com/72057646/198535062-27fd1220-85d0-449e-8892-8bfc5d804b35.png)
 
-### InfraStructure Page
-모듈이 지원하는 인프라 정보를 입력하는 페이지이다.   
+### Infrastructure Page
+It is for information of infrastructures for module required. 
 ![image](https://user-images.githubusercontent.com/72057646/198156476-9f466c11-c3d4-423d-bd9e-97222b18d435.png)
 
 ### SafeSecure Page
-모듈이 제공하는 안전, 보안 레벨 정보를 입력하는 페이지이다.
+It is for information of safety and security levels of the module.
 ![image](https://user-images.githubusercontent.com/72057646/198156589-7ada2280-e444-4140-b471-d0b6fd47bea6.png)
 
 ### Modeling Page
-시뮬레이션을 위해 모듈이 지원하는 모델링 관련 정보를 입력하는 페이지이다.
+It is for information of simulation modeling of the module.
 ![image](https://user-images.githubusercontent.com/72057646/198535784-7b337eac-72fa-4497-8174-44df362595c4.png)
 
 ### ExecutableForm Page
