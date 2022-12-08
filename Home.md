@@ -1,4 +1,4 @@
-Source code of the editor of information model for robot modules is available with [the specified license](https://github.com/informationModel/commonModules/wiki/License-for-the-editor-of-common-information-model-for-robot-modules) .
+Source code of the editor of information model for robot modules is available with [the specified license](https://github.com/informationModel/commonModules/wiki/License-the-editor-of-CIM-for-robot-modules) .
 
 **Built Code in [code](https://github.com/informationModel/commonModules) Tap: CIM Editor 0.9.1** <br>
 **Source Code in [code](https://github.com/informationModel/commonModules) Tap: Common Information Model 20221031**
